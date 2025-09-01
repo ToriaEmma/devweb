@@ -1,0 +1,9 @@
+User-Agent: *
+Disallow: /privacy-policy
+Disallow: /terms-of-use
+Disallow: /sales-policy
+Disallow: /contact
+Disallow: /404
+Disallow: /401
+
+Sitemap: https://www.eathungrytiger.com/sitemap.xml
